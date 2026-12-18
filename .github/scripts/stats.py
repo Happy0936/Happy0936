@@ -40,7 +40,7 @@ INK, MUTE, BG = "#eef0ff", "#a3a8c8", "#05060f"
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif"
 W, H = 1200, 250
 
-tiles = [("Public repos", len(own)), ("Stars earned", stars), ("Forks", forks), ("Followers", user["followers"])]
+tiles = [("Public repos", len(own)), ("Stars earned", stars), ("Languages used", len(langs)), ("Followers", user["followers"])]
 body = ""
 for i, (label, val) in enumerate(tiles):
     x, y = 30 + (i % 2) * 250, 30 + (i // 2) * 100
