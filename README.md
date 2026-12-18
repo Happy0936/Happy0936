@@ -1,218 +1,112 @@
-# Hi there, I'm **Happy Kumari** 👋
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Happy%20Kumari&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=M.Tech%20Data%20Science%20%40%20NIT%20Silchar%20%E2%80%A2%20AI%2FML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" alt="Happy Kumari" width="100%"/>
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=36BCF7FF&background=00000000&center=true&vCenter=true&width=900&lines=M.Tech+in+Data+Science+%40+NIT+Silchar;AI+%26+ML+Enthusiast;Generative+AI+%7C+RAG+%7C+LLMs;GATE+2025+Qualifier;400%2B+DSA+Problems+Solved" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=M.Tech+in+Data+Science+%40+NIT+Silchar;Open+to+full-time+AI%2FML+%26+Software+roles;Generative+AI+%7C+RAG+%7C+LLMs+%7C+Deep+Learning;GATE+2025+Qualified+%7C+400%2B+DSA+problems+solved" alt="Typing intro"/>
+</p>
 
-<br>
-
-
-<div align="center">
-
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Happy0936&theme=tokyonight"
-    alt="Happy Kumari GitHub Profile Details"
-    width="100%"
-  />
-
-  <br><br>
-
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Happy0936&theme=tokyonight"
-    alt="Happy Kumari GitHub Stats"
-    width="49%"
-  />
-
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Happy0936&theme=tokyonight"
-    alt="Happy Kumari Top Languages"
-    width="49%"
-  />
-
-</div>
-
+<p align="center">
+  <a href="https://happy0936.github.io"><img src="https://img.shields.io/badge/Portfolio-happy0936.github.io-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/happy-kumari/"><img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:happysingh0836@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Happy0936&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
+</p>
 
 ---
 
-<div align="center">
+## 👩‍💻 About Me
 
-🎓 **M.Tech (2025–2027)** in Data Science • **NIT Silchar**
-🎓 **B.Tech (2020–2024)** in Computer Science & Engineering • **Motihari College of Engineering**
-🏅 **GATE 2025 Qualified (CS)**
-💡 **Interested in** Data Science, AI/ML, Generative AI & Software Development
-🚀 **Building** AI-powered applications using ML, LLMs and RAG
+I'm an **M.Tech Data Science** student at **NIT Silchar** (2025–2027) who loves turning machine learning ideas into real, deployed products.
+I'm **looking for full-time AI/ML and Software Engineering roles**.
 
-</div>
-
----
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-<a href="https://github.com/Happy0936" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Happy0936-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/happy-kumari/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:happysingh0836@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-happysingh0836-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-</div>
+- 🤖 I build **Generative AI, RAG and LLM** apps, plus deep-learning models for vision and prediction
+- 🌱 Shipped end-to-end projects: model training, Flask / Django / Streamlit backends and live deployments
+- 🎓 B.Tech CSE (CGPA 8.90) • M.Tech CPI 8.82 • **GATE 2025 Qualified (CS)**
+- 📊 **400+ DSA problems** solved on LeetCode, HackerRank, GFG and CodeChef
+- 🌐 See everything in 3D on my portfolio: **[happy0936.github.io](https://happy0936.github.io)**
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🧊 3D Contribution Graph
 
-### 💻 Languages
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+</p>
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,html,css,js" alt="Languages"/>
+## 🛠️ Tech Stack
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark" alt="Languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,flask,django,mysql,git,github,docker,vscode&theme=dark" alt="Frameworks and tools"/>
+</p>
 
-### 🤖 AI / ML / Data Science
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Machine%20Learning-009688?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning"/>
-<img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge&logo=huggingface&logoColor=white" alt="NLP"/>
-<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
-<img src="https://img.shields.io/badge/RAG-FF6B35?style=for-the-badge&logoColor=white" alt="RAG"/>
-<img src="https://img.shields.io/badge/LLMs-4B0082?style=for-the-badge&logoColor=white" alt="LLMs"/>
-
-</div>
-
-### 📚 Frameworks & Libraries
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="Frameworks"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-
-</div>
-
-### 🌐 Web & Backend
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=django,flask,html,css,js" alt="Web Development"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logoColor=white" alt="REST API"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-
-</div>
-
-### 🗄️ Databases & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,docker,vscode,aws" alt="Tools"/>
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="RAG and LLMs"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+| Project | What it does | Tech |
+| :-- | :-- | :-- |
+| ⚖️ **[Legal Aid AI](https://github.com/Happy0936/Legal-Aid-AI)** | RAG + LLM legal assistant for Indian law: real-time legal Q&A, IPC section explorer and an AI chat assistant ([live](https://legal-aicom.vercel.app/)) | Python, Django, LangChain, RAG, LLMs |
+| 🔎 **[Legal Aid v2: Semantic Search](https://github.com/Happy0936/Legal_aid_v2_semantic_search)** | Semantic search and RAG assistant over Indian Penal Code provisions ([live](https://legalassistant-in.streamlit.app/)) | Python, RAG, Embeddings, Streamlit |
+| 🌾 **[CropSpectra](https://github.com/Happy0936/CropSpectra_)** | Detects tomato, potato and bell-pepper leaf diseases from a photo, with answers read aloud in Hindi, Bengali, Marathi and Bhojpuri ([live](https://cropspectra-v2.onrender.com)) | TensorFlow Lite, MobileNetV2, Flask |
+| 🎬 **[Movie Recommendation System](https://github.com/Happy0936/movie_recommendation_system)** | Content-based recommender that suggests 5 similar movies with posters and where to watch ([live](https://movie-recommender-happy.streamlit.app/)) | Python, Scikit-learn, NLTK, Streamlit, TMDB |
+| 🎞️ **[Bollywood Movie Recommender](https://github.com/Happy0936/bollywood-movie-recommender)** | Bollywood movie recommender with IMDb ratings and OTT links ([live](https://bollywood-movies-recommender.streamlit.app/)) | Python, Scikit-learn, Streamlit |
+| 📄 **[AI PDF Chat Assistant](https://github.com/Happy0936/AI-PDF-Chat-Assistant)** | Upload a PDF and ask questions about it using a RAG pipeline | React, Node.js, LangChain, Gemini |
+| ⚙️ **[Industrial Predictive Maintenance](https://github.com/Happy0936/Industrial-Predictive-Maintenance-System)** | Predicts machine failures from sensor data and suggests maintenance, with a dashboard | Python, ML, Streamlit |
+| 📡 **[Real-Time Radar Threat Assessment](https://github.com/Happy0936/Real-Time-Radar-Threat-Assessment-System)** | Real-time radar simulation with Kalman-style tracking and threat classification | C++17 |
 
-| 🚀 Project                                   | 📝 Description                                                                                                                                                                                      | 🛠️ Tech Stack                                                | 🔗 Link                                                             |
-| :------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------ | :------------------------------------------------------------------ |
-| **⚖️ LEGALai – Intelligent Legal Assistant** | AI-powered legal assistant using **Retrieval-Augmented Generation (RAG)** and **LLMs** to provide context-aware legal answers, semantic search, and intelligent interaction with legal information. | Python, Django, DRF, LangChain, LLM, RAG, Hugging Face, FAISS | [Repo 🔗](https://github.com/Happy0936/LEGALai)                     |
-| **📚 LegalAid – Legal Search System**        | Legal information search platform using **keyword-based search** to help users quickly find relevant legal sections and information.                                                                | Python, Django, HTML, CSS, JavaScript                         | [Repo 🔗](https://github.com/Happy0936/Legal_aid)                   |
-| **🌱 CropSpectra – Crop Disease Detection**  | CNN-based crop disease detection system that identifies crop diseases from leaf images and provides AI-powered multilingual assistance.                                                             | Python, TensorFlow, Keras, CNN, OpenCV, Flask, LangChain, LLM | [Repo 🔗](https://github.com/Happy0936/CropSpectra)                 |
-| **🎬 Movie Recommendation System**           | Content-based movie recommendation system that recommends similar movies through an interactive Netflix-style interface.                                                                            | Python, Pandas, Scikit-learn, Streamlit, TMDB                 | [Repo 🔗](https://github.com/Happy0936/Movie-Recommendation-System) |
-| **🎵 Music-Recommender**                     | Music recommendation system that recommends similar songs and artists based on similarity and provides YouTube links for easy access.                                                               | Python, Pandas, Jupyter Notebook                              | [Repo 🔗](https://github.com/Happy0936/Music-Recommender)           |
-| **📺 YouTube-Clone**                         | Front-end recreation of the YouTube interface with a responsive web layout and interactive components.                                                                                              | HTML, CSS, JavaScript                                         | [Repo 🔗](https://github.com/Happy0936/YouTube-Clone)               |
-| **⏱️ Timer-and-Stopwatch**                   | Interactive web-based timer and stopwatch application with a clean and responsive interface.                                                                                                        | HTML, CSS, JavaScript                                         | [Repo 🔗](https://github.com/Happy0936/Timer-and-Stopwatch)         |
+---
 
-</div>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Happy0936&theme=tokyonight" alt="GitHub stats" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Happy0936&theme=tokyonight" alt="Top languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Happy0936&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Happy0936&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
+</p>
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-<div align="center">
-
-🏅 **GATE 2025 Qualified (CS)**
-🎓 **B.Tech CSE CGPA: 8.90/10**
-🌟 **M.Tech Data Science CPI: 8.82**
-🏅 **9th Rank** in Bihar University – B.Tech CSE
-🚀 **Smart India Hackathon 2023** – Internal Round Shortlisted
-💡 **Bihar Innovation Challenge 2023** – First Round Shortlisted
-📊 **400+ DSA Problems Solved** across LeetCode, HackerRank, GFG & CodeChef
-📜 **CCNA – Cisco**
-📜 **Salesforce Certification**
-📜 **ISRO Machine Learning Course**
-📜 **NPTEL Certifications – C, Java & Python**
-
-</div>
+- 🏅 **GATE 2025 Qualified (CS)**
+- 🥇 **9th Rank** in Bihar University, B.Tech CSE
+- 🚀 **Smart India Hackathon 2023**, internal round shortlisted
+- 💡 **Bihar Innovation Challenge 2023**, first round shortlisted
+- 📜 CCNA (Cisco) • Salesforce • ISRO Machine Learning course • NPTEL: C, Java & Python
 
 ---
 
-## 📊 GitHub Analytics
+<p align="center">
+  <b>Thanks for visiting! Let's build something intelligent together. 🤖</b>
+</p>
 
-### 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Happy0936&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
-<br>
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Happy0936&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-## 📌 Currently Exploring
-
-<div align="center">
-
-🤖 **Generative AI & LLM Applications**
-🔎 **Retrieval-Augmented Generation (RAG)**
-🧠 **Machine Learning & Deep Learning**
-📊 **Data Science & Analytics**
-🧩 **AI Agents & Intelligent Systems**
-☁️ **Cloud & Deployment**
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Happy0936&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
-
-<br><br>
-
-### Thanks for visiting my profile! 🚀
-
-**Let's build something intelligent together! 🤖**
-
-</div>
-
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/>
+</p>
