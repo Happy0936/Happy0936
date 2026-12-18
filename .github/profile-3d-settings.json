@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-portfolio.svg",
+  "backgroundColor": "#0b0d1d",
+  "foregroundColor": "#eef0ff",
+  "strongColor": "#00e5ff",
+  "weakColor": "#a3a8c8",
+  "radarColor": "#7c5cff",
+  "growingAnimation": true,
+  "contribColors": ["#1a1d38", "#3a2d8a", "#7c5cff", "#4fa8ff", "#00e5ff"]
+}

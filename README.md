@@ -1,20 +1,19 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Happy%20Kumari&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=M.Tech%20Data%20Science%20%40%20NIT%20Silchar%20%E2%80%A2%20AI%2FML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" alt="Happy Kumari" width="100%"/>
+  <img src="./assets/header.svg" alt="Happy Kumari, M.Tech Data Science at NIT Silchar, AI/ML Engineer" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=M.Tech+in+Data+Science+%40+NIT+Silchar;Open+to+full-time+AI%2FML+%26+Software+roles;Generative+AI+%7C+RAG+%7C+LLMs+%7C+Deep+Learning;GATE+2025+Qualified+%7C+400%2B+DSA+problems+solved" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00E5FF&center=true&vCenter=true&width=820&lines=M.Tech+in+Data+Science+%40+NIT+Silchar;Open+to+full-time+AI%2FML+%26+Software+roles;Generative+AI+%7C+RAG+%7C+LLMs+%7C+Deep+Learning;GATE+2025+Qualified+%7C+400%2B+DSA+problems+solved" alt="Typing intro"/>
 </p>
 
 <p align="center">
-  <a href="https://happy0936.github.io"><img src="https://img.shields.io/badge/Portfolio-happy0936.github.io-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/happy-kumari/"><img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:happysingh0836@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Happy0936&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
+  <a href="https://happy0936.github.io"><img src="https://img.shields.io/badge/Portfolio-happy0936.github.io-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/happy-kumari/"><img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-7C5CFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:happysingh0836@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Happy0936&style=for-the-badge&color=7C5CFF&label=Profile+Views" alt="Profile views"/>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 👩‍💻 About Me
 
@@ -27,39 +26,50 @@ I'm **looking for full-time AI/ML and Software Engineering roles**.
 - 📊 **400+ DSA problems** solved on LeetCode, HackerRank, GFG and CodeChef
 - 🌐 See everything in 3D on my portfolio: **[happy0936.github.io](https://happy0936.github.io)**
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 🧊 3D Contribution Graph
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+  <img src="./profile-3d-contrib/profile-portfolio.svg" alt="3D contribution graph" width="100%"/>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark" alt="Languages"/>
+  <img src="https://img.shields.io/badge/Python-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=python" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=c" alt="C"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=cplusplus" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=openjdk" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=javascript" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=html5" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=css" alt="CSS"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,flask,django,mysql,git,github,docker,vscode&theme=dark" alt="Frameworks and tools"/>
+  <img src="https://img.shields.io/badge/TensorFlow-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=tensorflow" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/PyTorch-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=pytorch" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Keras-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=keras" alt="Keras"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=scikitlearn" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/OpenCV-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=opencv" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Pandas-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=pandas" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=numpy" alt="NumPy"/>
+  <br/>
+  <img src="https://img.shields.io/badge/LangChain-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=langchain" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=huggingface" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=openai" alt="RAG & LLMs"/>
+  <img src="https://img.shields.io/badge/Flask-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=flask" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Django-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=django" alt="Django"/>
+  <img src="https://img.shields.io/badge/Streamlit-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=streamlit" alt="Streamlit"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL%20%2F%20MySQL-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=mysql" alt="SQL / MySQL"/>
+  <img src="https://img.shields.io/badge/Git-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=git" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Docker-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=docker" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Jupyter-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=jupyter" alt="Jupyter"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="RAG and LLMs"/>
-</p>
-
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 🚀 Featured Projects
 
@@ -74,24 +84,23 @@ I'm **looking for full-time AI/ML and Software Engineering roles**.
 | ⚙️ **[Industrial Predictive Maintenance](https://github.com/Happy0936/Industrial-Predictive-Maintenance-System)** | Predicts machine failures from sensor data and suggests maintenance, with a dashboard | Python, ML, Streamlit |
 | 📡 **[Real-Time Radar Threat Assessment](https://github.com/Happy0936/Real-Time-Radar-Threat-Assessment-System)** | Real-time radar simulation with Kalman-style tracking and threat classification | C++17 |
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Happy0936&theme=tokyonight" alt="GitHub stats" height="170"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Happy0936&theme=tokyonight" alt="Top languages" height="170"/>
+  <img src="./assets/stats.svg" alt="GitHub stats and most used languages" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Happy0936&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=Happy0936&hide_border=true&border_radius=22&background=0B0D1D&stroke=2A2D4A&ring=7C5CFF&fire=00E5FF&currStreakNum=00E5FF&currStreakLabel=00E5FF&sideNums=EEF0FF&sideLabels=A3A8C8&dates=A3A8C8" alt="GitHub streak" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Happy0936&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Happy0936&bg_color=0B0D1D&color=A3A8C8&title_color=EEF0FF&line=7C5CFF&point=00E5FF&area=true&area_color=7C5CFF&hide_border=true&radius=22" alt="Contribution activity graph" width="100%"/>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 ## 🏆 Achievements & Certifications
 
@@ -101,12 +110,12 @@ I'm **looking for full-time AI/ML and Software Engineering roles**.
 - 💡 **Bihar Innovation Challenge 2023**, first round shortlisted
 - 📜 CCNA (Cisco) • Salesforce • ISRO Machine Learning course • NPTEL: C, Java & Python
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
 <p align="center">
   <b>Thanks for visiting! Let's build something intelligent together. 🤖</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/>
+  <img src="./assets/footer.svg" alt="" width="100%"/>
 </p>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff4ecd"/></linearGradient><clipPath id="c"><rect width="1200" height="230" rx="22"/></clipPath>
+<radialGradient id="r"><stop offset="0" stop-color="#7c5cff" stop-opacity=".45"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient></defs>
+<style>.w1{animation:m 12s linear infinite}.w2{animation:m 18s linear infinite reverse}@keyframes m{to{transform:translateX(-600px)}}</style>
+<g clip-path="url(#c)"><rect width="1200" height="230" fill="#0b0d1d"/>
+<circle cx="600" cy="40" r="380" fill="url(#r)"/>
+<path class="w2" d="M0 185 Q75 145 150 185 T300 185 Q375 145 450 185 T600 185 Q675 145 750 185 T900 185 Q975 145 1050 185 T1200 185 Q1275 145 1350 185 T1500 185 Q1575 145 1650 185 T1800 185 Q1875 145 1950 185 T2100 185 Q2175 145 2250 185 T2400 185 L2400 230 L0 230Z" fill="url(#g)" opacity=".35"/>
+<path class="w1" d="M0 200 Q75 172 150 200 T300 200 Q375 172 450 200 T600 200 Q675 172 750 200 T900 200 Q975 172 1050 200 T1200 200 Q1275 172 1350 200 T1500 200 Q1575 172 1650 200 T1800 200 Q1875 172 1950 200 T2100 200 Q2175 172 2250 200 T2400 200 L2400 230 L0 230Z" fill="url(#g)" opacity=".9"/></g>
+<text x="600" y="92" text-anchor="middle" font-size="58" font-weight="800" fill="#eef0ff" letter-spacing="-1">Happy Kumari</text>
+<text x="600" y="134" text-anchor="middle" font-size="19" fill="#a3a8c8">M.Tech Data Science @ NIT Silchar  •  AI/ML Engineer</text>
+</svg>
