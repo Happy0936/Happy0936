@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile-3d.yml"
+      - ".github/scripts/**"
 
 permissions:
   contents: write
@@ -22,11 +23,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Build stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/stats.py assets/stats.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          if git commit -m "Update 3D contribution graph"; then
+          if git commit -m "Update 3D contribution graph and stats"; then
             git push
           fi
