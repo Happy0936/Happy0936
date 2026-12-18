@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://happy0936.github.io"><img src="https://img.shields.io/badge/Portfolio-happy0936.github.io-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/happy-kumari/"><img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-7C5CFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/happy-kumari/"><img src="https://img.shields.io/badge/LinkedIn-Happy%20Kumari-7C5CFF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn"/></a>
   <a href="mailto:happysingh0836@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Happy0936&style=for-the-badge&color=7C5CFF&label=Profile+Views" alt="Profile views"/>
 </p>
@@ -57,7 +57,7 @@ I'm **looking for full-time AI/ML and Software Engineering roles**.
   <br/>
   <img src="https://img.shields.io/badge/LangChain-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=langchain" alt="LangChain"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=huggingface" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=openai" alt="RAG & LLMs"/>
+  <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=googlegemini" alt="RAG & LLMs"/>
   <img src="https://img.shields.io/badge/Flask-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=flask" alt="Flask"/>
   <img src="https://img.shields.io/badge/Django-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=django" alt="Django"/>
   <img src="https://img.shields.io/badge/Streamlit-0B0D1D?style=for-the-badge&logoColor=00E5FF&logo=streamlit" alt="Streamlit"/>
