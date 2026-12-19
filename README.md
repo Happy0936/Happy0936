@@ -80,7 +80,7 @@ I'm **looking for full-time AI/ML and Software Engineering roles**.
 | 🌾 **[CropSpectra](https://github.com/Happy0936/CropSpectra_)** | Detects tomato, potato and bell-pepper leaf diseases from a photo, with answers read aloud in Hindi, Bengali, Marathi and Bhojpuri ([live](https://cropspectra-v2.onrender.com)) | TensorFlow Lite, MobileNetV2, Flask |
 | 🎬 **[Movie Recommendation System](https://github.com/Happy0936/movie_recommendation_system)** | Content-based recommender that suggests 5 similar movies with posters and where to watch ([live](https://movie-recommender-happy.streamlit.app/)) | Python, Scikit-learn, NLTK, Streamlit, TMDB |
 | 🎞️ **[Bollywood Movie Recommender](https://github.com/Happy0936/bollywood-movie-recommender)** | Bollywood movie recommender with IMDb ratings and OTT links ([live](https://bollywood-movies-recommender.streamlit.app/)) | Python, Scikit-learn, Streamlit |
-| 📄 **[AI PDF Chat Assistant](https://github.com/Happy0936/AI-PDF-Chat-Assistant)** | Upload a PDF and ask questions about it using a RAG pipeline | React, Node.js, LangChain, Gemini |
+| 📄 **[AI PDF Chat Assistant](https://github.com/Happy0936/AI-PDF-Chat-Assistant)** | Upload a PDF and ask questions about it using a RAG pipeline ([live](https://ai-pdf-chat-assistant-eight.vercel.app/)) | React, Node.js, LangChain, Gemini |
 | ⚙️ **[Industrial Predictive Maintenance](https://github.com/Happy0936/Industrial-Predictive-Maintenance-System)** | Predicts machine failures from sensor data and suggests maintenance, with a dashboard | Python, ML, Streamlit |
 | 📡 **[Real-Time Radar Threat Assessment](https://github.com/Happy0936/Real-Time-Radar-Threat-Assessment-System)** | Real-time radar simulation with Kalman-style tracking and threat classification | C++17 |
 
